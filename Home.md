@@ -2,7 +2,7 @@
 
 ADB로 삼성 갤럭시의 카메라 셔터음 강제 설정을 해제하고, 카메라를 켤 때 소리 모드를 무음으로 바꾸는 빅스비 루틴까지 한 번에 추가합니다.
 
-![무음 적용 완료 화면](images/app_04_muted.png)
+![무음 적용 완료 화면](https://raw.githubusercontent.com/wiki/seunghunchoi-dev/galaxy-camera-mute/images/app_04_muted.png)
 
 ## 다운로드
 
